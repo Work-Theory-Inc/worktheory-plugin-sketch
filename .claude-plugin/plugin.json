@@ -1,0 +1,21 @@
+{
+  "name": "worktheory-sketch",
+  "displayName": "Work Theory (sketch)",
+  "version": "1.1.1",
+  "description": "Work on your projects with the advice of the guides you invited, kept in Work Theory: the project's record, your guides' playbooks, their notes and questions, and saving the decisions you make; and, if you guide other people's projects, what is waiting for you and your team's playbook. (Work Theory's sketch environment: fake data only.)",
+  "author": {
+    "name": "Work Theory",
+    "email": "hello@worktheory.ai",
+    "url": "https://worktheory.ai"
+  },
+  "homepage": "https://worktheory.ai",
+  "license": "LicenseRef-WorkTheory-Plugin",
+  "privacyPolicyUrl": "https://worktheory.ai/privacy",
+  "keywords": [
+    "work theory",
+    "guides",
+    "projects",
+    "playbook",
+    "advice"
+  ]
+}

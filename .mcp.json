@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "worktheory-sketch": {
+      "type": "http",
+      "url": "https://aeifgucehjgdhdiicsel.supabase.co/functions/v1/mcp"
+    }
+  }
+}
